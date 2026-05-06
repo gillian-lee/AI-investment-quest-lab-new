@@ -1,1 +1,2 @@
-# AI-investment-quest-lab-new
+# AI-investment-quest-lab2026
+Created with CodeSandbox
